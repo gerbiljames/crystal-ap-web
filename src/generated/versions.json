@@ -8,11 +8,11 @@
       "channel": "stable",
       "package": "pokemon_crystal",
       "game": "Pokemon Crystal",
-      "world_version": "6.0.6",
-      "display_version": "6.0.6",
+      "world_version": "6.0.9",
+      "display_version": "6.0.9",
       "minimum_patch_version": "6.0.0",
-      "tar": "worlds/pokemon_crystal-6.0.6.tar",
-      "size": 4208640
+      "tar": "worlds/pokemon_crystal-6.0.9.tar",
+      "size": 4198400
     }
   ]
 }
